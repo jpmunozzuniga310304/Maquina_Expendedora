@@ -28,6 +28,14 @@ namespace maquinaExpendedora_Ejercicio
             bproducto2.Image = imagen2;
             bproducto2.BackgroundImageLayout = ImageLayout.Stretch;
 
+            Image imagen3 = Image.FromFile(@"Imagenes\hq720.jpg");
+            bproducto3.Image = imagen3;
+            bproducto3.BackgroundImageLayout = ImageLayout.Zoom;
+
+            Image imagen4 = Image.FromFile(@"Imagenes\hq720.jpg");
+            bproducto4.Image = imagen4;
+            bproducto4.BackgroundImageLayout = ImageLayout.Stretch;
+
         }
 
         private void panel1_Paint(object sender, PaintEventArgs e)
@@ -82,6 +90,76 @@ namespace maquinaExpendedora_Ejercicio
         {
             Administracion admin = new Administracion(); // instancia de la ventana administracion
             admin.ShowDialog();
+        }
+
+        private void label15_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void bproducto3_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void bproducto4_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void button6_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void button7_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void button8_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void button9_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void button10_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void button11_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void button12_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void button13_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void button14_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void button15_Click(object sender, EventArgs e)
+        {
+
+        }
+
+        private void button16_Click(object sender, EventArgs e)
+        {
+
         }
     }
 }
